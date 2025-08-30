@@ -1,0 +1,99 @@
+﻿Supply,Nickname 1,Nickname 2,Location
+Syringe 5 mL,Small syringe,,D3-2
+Syringe 10 mL,Standard syringe,,A2-3
+Syringe 20 mL,,,E3-4
+IV Catheter 18G,Large bore IV,,B1-1
+IV Catheter 20G,Standard IV,,A3-4
+IV Catheter 22G,Small IV,,G3-4
+Scalpel #10,,,E1-4
+Scalpel #11,Stab blade,,D2-1
+Scalpel #15,,,B1-1
+Surgical Gloves (Small),,,H3-1
+Surgical Gloves (Medium),,,F2-2
+Surgical Gloves (Large),,,G2-3
+Sterile Gauze 2x2,,,E1-1
+Sterile Gauze 4x4,,,D2-1
+Adhesive Bandage,Band-Aid,,E3-4
+Elastic Bandage,ACE wrap,,E1-4
+Tourniquet,,,E3-4
+Alcohol Prep Pad,Alcohol wipe,,G2-3
+Chlorhexidine Swab,CHG wipe,,C2-4
+Suture 3-0 Nylon,,,D3-2
+Suture 4-0 Vicryl,,,E2-1
+Suture 5-0 Prolene,,,D2-3
+Stapler (Skin),Skin stapler,,E1-3
+Staple Remover,,,G1-2
+Hemostat (Curved),Kelly clamp,,C3-2
+Hemostat (Straight),,,H1-2
+Needle Holder,Driver,,B3-3
+Scissors (Mayo),,,G1-4
+Scissors (Metzenbaum),Metz,,D3-1
+Scissors (Bandage),Trauma shears,,B3-2
+Speculum (Vaginal),,,E3-4
+Speculum (Nasal),,,D1-1
+Forceps (Tissue),Pickups,,A3-3
+Forceps (Adson),,,B2-1
+Forceps (Allis),,,F1-4
+Forceps (Babcock),,,H3-4
+Retractor (Army-Navy),,,G3-4
+Retractor (Weitlaner),,,D3-3
+Retractor (Richardson),,,A1-1
+Retractor (Senn),,,G1-2
+Catheter (Foley 14F),,,B3-2
+Catheter (Foley 16F),,,B2-2
+Catheter (Foley 18F),,,D3-1
+Urine Collection Bag,,,D1-2
+NG Tube 12F,Feeding tube,,H2-4
+NG Tube 16F,,,G3-3
+Chest Tube 28F,,,E2-4
+Chest Tube 32F,,,C1-3
+Chest Tube 36F,,,C1-4
+Endotracheal Tube 7.0,ET tube,,D3-1
+Endotracheal Tube 7.5,,,C2-1
+Endotracheal Tube 8.0,,,F3-2
+Laryngoscope Blade (Mac 3),,,G3-3
+Laryngoscope Blade (Mac 4),,,H3-3
+Laryngoscope Blade (Miller 2),,,D1-1
+Laryngoscope Handle,,,B3-2
+Bag-Valve Mask (Adult),Ambu bag,,H1-2
+Bag-Valve Mask (Pediatric),,,A2-2
+Oxygen Mask (Non-rebreather),NRB mask,,H1-1
+Oxygen Mask (Simple),,,A3-1
+Nasal Cannula,,,C1-2
+Suction Catheter,,,C2-4
+Yankauer Suction,Oral suction,,B3-4
+IV Start Kit,,,H2-2
+IV Tubing Primary,,,F2-4
+IV Tubing Secondary,Piggyback,,H3-2
+IV Fluid NS 1L,Normal saline,,E2-3
+IV Fluid LR 1L,Lactated Ringers,,E3-3
+IV Pump Set,,,C1-3
+Blood Collection Tube (Blue Top),Citrate tube,,D2-2
+Blood Collection Tube (Purple Top),EDTA tube,,D3-2
+Blood Collection Tube (Green Top),Heparin tube,,E3-4
+Blood Collection Tube (Red Top),Serum tube,,F3-4
+Specimen Cup (Urine),,,G2-2
+Specimen Cup (Stool),,,E1-1
+Surgical Mask,,,G3-4
+N95 Mask,Respirator,,G3-3
+Face Shield,,,G3-1
+Isolation Gown,Yellow gown,,F1-3
+Hair Cover,Bouffant cap,,E3-3
+Shoe Covers,,,G2-3
+Defibrillator Pads,AED pads,,A3-3
+Defibrillator Gel,,,F2-4
+ECG Electrodes,Leads,,B1-3
+BP Cuff (Adult),,,B1-4
+BP Cuff (Pediatric),,,G3-4
+BP Cuff (Large Adult),,,F3-1
+Thermometer Probe Covers,,,H1-4
+Pulse Oximeter Probe,,,B3-1
+Glucometer Test Strips,,,A2-1
+Lancets,,,D2-2
+Insulin Syringe,,,C2-2
+Epinephrine 1mg/mL,Epi,,G3-4
+Atropine 1mg/10mL,,,A1-1
+Amiodarone 150mg/3mL,,,A1-2
+Lidocaine 2% Vial,,,G3-2
+Heparin 5000U/mL,,,F2-3
+Propofol 200mg/20mL,,,H1-3
